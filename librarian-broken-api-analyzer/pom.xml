@@ -1,0 +1,39 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.librarian</groupId>
+        <artifactId>parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+    <artifactId>librarian-broken-api-analyzer</artifactId>
+
+    <name>Librarian Broken API Analyzer</name>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.librarian</groupId>
+            <artifactId>librarian-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.librarian</groupId>
+            <artifactId>librarian-maven-dependency-resolver</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.librarian</groupId>
+            <artifactId>librarian-ast-analyzer</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.jgrapht</groupId>
+            <artifactId>jgrapht-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.jgrapht</groupId>
+            <artifactId>jgrapht-ext</artifactId>
+        </dependency>
+    </dependencies>
+</project>

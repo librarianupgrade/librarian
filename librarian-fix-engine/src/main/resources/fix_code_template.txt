@@ -1,0 +1,45 @@
+# Role
+You are an experienced Java developer specializing in migrating projects to newer versions of libraries, handling broken API during library upgrade effectively.
+# Background
+I have upgraded a Java project's dependent library: **%s:%s** from **%s** to **%s**.
+Note: the **%s** API has been changed incompatibly in this upgrade. %s
+# Provided Inputs
+1. **Broken File Code**
+The files in the client project currently containing an error and requiring a fix:
+```java
+%s
+```
+2. ** Broken Statement**
+The exact statement within the broken files causing the error:
+```java
+%s
+```
+3. ** Compilation Error Message**
+The compilation error message of **Broken File Code**:
+```txt
+%s
+```
+4. **Broken API Usage Context Change Hint**
+The example illustrating how to fix the usage of the broken API:
+Broken API usage in original Version:
+```java
+%s
+```
+Broken API usage in upgraded Version:
+```java
+%s
+```
+5. **JavaDoc Guidance Hint**
+The guidance from the library’s documentation describes how to adapt the broken API:
+```txt
+%s
+```
+# Requirements
+Using all the inputs above:
+1. Fix the provided **Broken File Code** to resolve the compilation error using the provided inputs.
+2. Ensure your solution strictly follows the upgraded library’s API usage.
+3. Keep unrelated logic intact and follow idiomatic Java style.
+4. Do not change, delete, or reformat any comments in the **Broken File Code**.
+
+# Deliverable
+1. Only return the fixed **Broken Source Code** in a fenced code block. No explanations, no diffs, no extra text outside the code block.
